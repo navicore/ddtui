@@ -1,0 +1,32 @@
+# Zig build artifacts
+zig-cache/
+zig-out/
+.zig-cache/
+
+# Build output
+*.o
+*.a
+*.so
+*.dll
+*.dylib
+*.exe
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment files
+.env
+.env.local
+
+# Credentials (prevent accidentally committing API keys)
+**/secrets/
+*.key
+*.pem
+
+# OS specific
+Thumbs.db

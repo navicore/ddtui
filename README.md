@@ -1,3 +1,8 @@
+<!-- ghmig:moved -->
+> **This repository has moved to [https://git.navicore.tech/navicore/ddtui](https://git.navicore.tech/navicore/ddtui).**
+>
+> The GitHub copy is archived and no longer maintained.
+
 # ddtui
 
 A fast terminal user interface for Datadog log searching.
